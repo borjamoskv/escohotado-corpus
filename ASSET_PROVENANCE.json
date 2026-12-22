@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "borjamoskv/escohotado-corpus",
-  "reference_commit": "a070cfc75cfb69f49286dccb75ec09fdf250f458",
+  "reference_commit": "25f46848e2e90369a01069573938521e60991a2b",
   "assets": [
     {
       "path": "data_mlx/train.jsonl",
@@ -22,8 +22,8 @@
     {
       "path": "moskv1_28792_master_sharegpt.jsonl",
       "kind": "dataset",
-      "bytes": 61328712,
-      "git_blob_sha1": "3fda145bffc86d6de31507238b5f00464e4b3a24",
+      "bytes": 60233897,
+      "git_blob_sha1": "c6d4b389ecec3ebaebcc704c2cd8f10860b37403",
       "catalog_id": null,
       "permission_evidence": null
     },

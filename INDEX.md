@@ -1,6 +1,6 @@
 # Collection index
 
-The [reference snapshot](https://github.com/borjamoskv/escohotado-corpus/tree/a070cfc75cfb69f49286dccb75ec09fdf250f458) has 32 tracked assets in the scope below.
+The [reference snapshot](https://github.com/borjamoskv/escohotado-corpus/tree/25f46848e2e90369a01069573938521e60991a2b) has 32 tracked assets in the scope below.
 
 | Group | Paths | Files | Review before reuse |
 | --- | --- | ---: | --- |
