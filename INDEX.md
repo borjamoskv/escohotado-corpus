@@ -26,7 +26,7 @@ Las referencias de línea son posiciones del OCR local, no paginación editorial
 
 ## Inventario de assets
 
-[ASSET_PROVENANCE.json](ASSET_PROVENANCE.json) registra la ruta, la categoría, el tamaño y el identificador de blob Git de los 32 assets del [snapshot de referencia](https://github.com/borjamoskv/escohotado-corpus/tree/25f46848e2e90369a01069573938521e60991a2b): 25 textos, 5 datasets y 2 ficheros del adaptador MLX. `verify_assets.py` comprueba que los assets versionados coinciden. Un `permission_evidence` nulo significa que no consta ninguna autorización.
+[ASSET_PROVENANCE.json](ASSET_PROVENANCE.json) registra la ruta, la categoría, el tamaño y el identificador de blob Git de los 32 assets del [snapshot de referencia](https://github.com/borjamoskv/escohotado-corpus/tree/595ff296d64de49215f21ba7db4db8ae6ad8e7b6): 25 textos, 5 datasets y 2 ficheros del adaptador MLX. `verify_assets.py` comprueba que los assets versionados coinciden. Un `permission_evidence` nulo significa que no consta ninguna autorización.
 
 Revise cada asset nuevo o modificado antes de actualizar el inventario.
 
