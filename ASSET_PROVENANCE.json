@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "borjamoskv/escohotado-corpus",
-  "reference_commit": "25f46848e2e90369a01069573938521e60991a2b",
+  "reference_commit": "595ff296d64de49215f21ba7db4db8ae6ad8e7b6",
   "assets": [
     {
       "path": "data_mlx/train.jsonl",
