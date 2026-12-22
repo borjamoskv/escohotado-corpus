@@ -1,41 +1,27 @@
-<!-- C5-REAL EXERGY CERTIFIED -->
-# Repositorio Especial Antonio Escohotado ("Escota")
+# Collection index
 
-Este directorio constituye la colección documental y ontológica especializada de la obra completa, textos y modelos formales de **Antonio Escohotado (Escota)** dentro del marco **C5-REAL / Teorema Robinson-Moskv**.
+The [reference snapshot](https://github.com/borjamoskv/escohotado-corpus/tree/25f46848e2e90369a01069573938521e60991a2b) has 32 tracked assets in the scope below.
 
----
+| Group | Paths | Files | Review before reuse |
+| --- | --- | ---: | --- |
+| Reading collection | `texts/` | 25 | Identify the edition, author, transcription source and permitted uses for each text. |
+| Datasets | Root JSONL files and `data_mlx/` | 5 | Link each derived dataset to its inputs, transformations and applicable terms. |
+| MLX adapter | `moskv1_mlx_adapters/` | 2 | Identify the base model revision, training inputs and applicable terms for the weights and configuration. |
 
-## 1. Estructura del Repositorio
+## Reading the inventory
 
-- `texts/`: Almacenamiento en texto plano sin sobrecoste (formatos OCR `DjVuTXT` / `hOCR`).
-- `manifest.json`: Índice estructurado de obras, hashes, URLs de Internet Archive e identificadores.
-- `escota_search.py`: Motor de búsqueda y consulta ontológica por comandos sobre el corpus en local.
-- Integración ontológica existente en el proyecto:
-  - Definición YAML: [escohotado_tripartite_invariant.yaml](file:///Users/borjafernandezangulo/10_PROJECTS/Teorema-Robinson-Moskv/docs/ontology/escohotado_tripartite_invariant.yaml)
-  - Motor de Sustancia: [escohotado_substance_ontology.py](file:///Users/borjafernandezangulo/10_PROJECTS/Teorema-Robinson-Moskv/src/cortex-engine/cortex-persist/cortex_python/core/escohotado_substance_ontology.py)
-  - Motor de Caos y Complejidad: [escohotado_chaos_engine.py](file:///Users/borjafernandezangulo/10_PROJECTS/Teorema-Robinson-Moskv/src/cortex-engine/cortex-persist/cortex_python/engines/escohotado_chaos_engine.py)
-  - CLI: [escohotado_cli.py](file:///Users/borjafernandezangulo/10_PROJECTS/Teorema-Robinson-Moskv/src/cortex-engine/cortex-persist/cortex_python/core/escohotado_cli.py)
+[ASSET_PROVENANCE.json](ASSET_PROVENANCE.json) records the source repository and commit. Each record gives the relative path, category, byte count and Git blob identifier. A Git SHA-1 blob ID includes Git's object header. It differs from a checksum of the raw file.
 
----
+The optional `catalog_id` refers to an entry in the existing [work catalogue](manifest.json). The catalogue contains historical machine-specific paths. Use the relative paths in the inventory when locating assets.
 
-## 2. Invariante Tripartito Escohotadiano (Ω118)
+A null `permission_evidence` means this inventory supplies no supporting record. The original source or specific usage rights may require additional review. Preserve the reference snapshot and document the basis for any updated permissions.
 
-Toda auditoría y evaluación de sistemas dinámicos en el proyecto sigue el Invariante Ω118:
-1. **Monismo de Sustancia Continua**: Superación del dualismo sujeto-objeto (*Realidad y Substancia*, 1985).
-2. **Emergencia No Lineal sin Diseñador Exógeno**: Autogestión de la complejidad (*Caos y Orden*, 1999).
-3. **Inviolabilidad de las Señales de Precio e Intercambio Libre**: Rechazo del dirigismo burocrático (*Los Enemigos del Comercio* / *Las Drogas*).
+## Personal data
 
----
+`moskv1_28792_master_sharegpt.jsonl` keeps its original name but no longer has all of its original rows. Rows with personal data, credentials or machine-specific home paths were removed whole. `dataset_health_report.json` describes the dataset before that removal.
 
-## 3. Principio de Licenciamiento "Copyfree"
+[scrub_dataset.py](scrub_dataset.py) checks the committed datasets for home paths, WhatsApp identifiers, personal email addresses, Spanish identity numbers and Gmail app passwords. CI runs it through the tests. It is not a full anonymization: names, public posts and other identifying text can remain. Run it again after rebuilding a dataset with `prepare_master_dataset.py`.
 
-Toda la obra de Antonio Escohotado fue declarada explícitamente por el autor en modalidad **Copyfree** (libre distribución, copia y acceso universal al conocimiento), eliminando monopolios artificiales de difusión. La conservación e ingesta de su corpus en `escohotado-corpus/` respeta íntegramente la voluntad expresa del pensador.
+## Updates
 
----
-
-## 4. Uso del Búsqueda en Local
-
-```bash
-python3 escota_search.py "substancia"
-python3 escota_search.py "termodinámica"
-```
+Review any new or changed assets independently before updating the inventory. Compare the new commit and per-file object IDs against a trusted Git checkout. Keep evidence of source and permissions separate from integrity checks. Historical reports describe their own runs and should be reproduced before quoting metrics for another snapshot.

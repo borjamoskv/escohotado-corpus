@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "repository": "borjamoskv/escohotado-corpus",
+  "reference_commit": "25f46848e2e90369a01069573938521e60991a2b",
+  "assets": [
+    {
+      "path": "data_mlx/train.jsonl",
+      "kind": "dataset",
+      "bytes": 237638,
+      "git_blob_sha1": "867e34ad4bafc3425a8accf757b25de202fee305",
+      "catalog_id": null,
+      "permission_evidence": null
+    },
+    {
+      "path": "data_mlx/valid.jsonl",
+      "kind": "dataset",
+      "bytes": 28562,
+      "git_blob_sha1": "cb046b3c90f96bb8e929b73f74b1c6bb1c854a03",
+      "catalog_id": null,
+      "permission_evidence": null
+    },
+    {
+      "path": "moskv1_28792_master_sharegpt.jsonl",
+      "kind": "dataset",
+      "bytes": 60233897,
+      "git_blob_sha1": "c6d4b389ecec3ebaebcc704c2cd8f10860b37403",
+      "catalog_id": null,
+      "permission_evidence": null
+    },
+    {
+      "path": "moskv1_filosofo_sharegpt.jsonl",
+      "kind": "dataset",
+      "bytes": 2734684,
+      "git_blob_sha1": "f80bb199ee52c08cddcb60a7ac324c7d2978a59a",
+      "catalog_id": null,
+      "permission_evidence": null
+    },
+    {
+      "path": "moskv1_mlx_adapters/adapter_config.json",
+      "kind": "adapter",
+      "bytes": 1171,
+      "git_blob_sha1": "a3898407b16a180421e626be37a15c86e84a59d6",
+      "catalog_id": null,
+      "permission_evidence": null
+    },
+    {
+      "path": "moskv1_mlx_adapters/adapters.safetensors",
+      "kind": "adapter",
+      "bytes": 10491754,
+      "git_blob_sha1": "443b2b51aecc9cab4135e82f3d7213cd999ac768",
+      "catalog_id": null,
+      "permission_evidence": null
+    },
+    {
+      "path": "moskv1_sovereign_master_sharegpt.jsonl",
+      "kind": "dataset",
+      "bytes": 285351,
+      "git_blob_sha1": "8c0aac6146f18e12f64bc80b22529a9caf587e55",
+      "catalog_id": null,
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/AXIOMS.md",
+      "kind": "source_text",
+      "bytes": 7940,
+      "git_blob_sha1": "523f9d9fdc114cbdeefcdec0e767edd3589c8a11",
+      "catalog_id": "c5-real-axioms",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/CORTEX-CAPABILITIES.md",
+      "kind": "source_text",
+      "bytes": 11935,
+      "git_blob_sha1": "d836ef516b67a6666591dc4ce7e2f6255c47c1f8",
+      "catalog_id": "c5-real-cortex-capabilities",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/CORTEX-NATIVE-TECHNOLOGIES.md",
+      "kind": "source_text",
+      "bytes": 11955,
+      "git_blob_sha1": "0f0453becbb508c381ff289b9a7bc8697b049900",
+      "catalog_id": "c5-real-cortex-native-technologies",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/CORTEX_ARCHITECTURE_WHITEPAPER.md",
+      "kind": "source_text",
+      "bytes": 6328,
+      "git_blob_sha1": "a75b026b90a4e3f66738af2be6257a0785df2d1b",
+      "catalog_id": "c5-real-cortex-architecture-whitepaper",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/FORMAL_SYSTEM_ESCOHOTADO.md",
+      "kind": "source_text",
+      "bytes": 4891,
+      "git_blob_sha1": "ae97cd55125779007386e38fdcd0218497eadfac",
+      "catalog_id": "escohotado-formal-system",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/IMMUNITY-LAYER.md",
+      "kind": "source_text",
+      "bytes": 5203,
+      "git_blob_sha1": "b48fec9ba0e22bdb9cb27cdbaecafcba72209c12",
+      "catalog_id": "c5-real-immunity-layer",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/TRUST-SEMANTICS.md",
+      "kind": "source_text",
+      "bytes": 18747,
+      "git_blob_sha1": "352c50495ecd122840fe9e9ee4c69d040def44ba",
+      "catalog_id": "c5-real-trust-semantics",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/caos_y_orden_djvu.txt",
+      "kind": "source_text",
+      "bytes": 694450,
+      "git_blob_sha1": "ee6f2b5b099ac0db85b99e86325579f88d03edd9",
+      "catalog_id": "escohotado-caos-y-orden",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/cognitive_sovereignty_architectures.md",
+      "kind": "source_text",
+      "bytes": 18328,
+      "git_blob_sha1": "bee8c1aa771f12f756ea02def011438905810f9b",
+      "catalog_id": "c5-real-cognitive-sovereignty-architectures",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/comparativa-memoria-agentes-ia-2026.md",
+      "kind": "source_text",
+      "bytes": 13805,
+      "git_blob_sha1": "b7b3348270892e96c77633c4da9baaf67a09429c",
+      "catalog_id": "c5-real-comparativa-memoria-agentes-ia-2026",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/estado-publico-claims-y-limites.md",
+      "kind": "source_text",
+      "bytes": 19210,
+      "git_blob_sha1": "e838299af2ff5c50aa22e6f02d92447830bc88fe",
+      "catalog_id": "c5-real-estado-publico-claims-y-limites",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/ingenieria_inversa_caos_y_orden_escohotado.md",
+      "kind": "source_text",
+      "bytes": 3448,
+      "git_blob_sha1": "8c556efc8082860eaf444d3db0f7f537e53c0b0a",
+      "catalog_id": "escohotado-caos-y-orden-ing-inv",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/ingenieria_inversa_enemigos_del_comercio_escohotado.md",
+      "kind": "source_text",
+      "bytes": 5729,
+      "git_blob_sha1": "f3f1e307fa9b41f0a19f55ba9bf43983e3728fb3",
+      "catalog_id": "escohotado-enemigos-del-comercio-ing-inv",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/ingenieria_inversa_historia_drogas_escohotado.md",
+      "kind": "source_text",
+      "bytes": 5330,
+      "git_blob_sha1": "8d1ad6b67f7a1240e2dc5fc2c013ac690fc997f8",
+      "catalog_id": "escohotado-historia-drogas-ing-inv",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/ingenieria_inversa_somos_informacion_somos_bytes_escohotado_segarra.md",
+      "kind": "source_text",
+      "bytes": 7643,
+      "git_blob_sha1": "d3d07e922d9e2282368f55ceefb4efb5d171a7ff",
+      "catalog_id": "escohotado-somos-informacion-somos-bytes-ing-inv",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/peano-soberano.md",
+      "kind": "source_text",
+      "bytes": 7520,
+      "git_blob_sha1": "a432a8313043e521a0f8ad76430fc142266e236e",
+      "catalog_id": "c5-real-peano-soberano",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/por-que-los-agentes-autonomos-se-descontrolan.md",
+      "kind": "source_text",
+      "bytes": 9786,
+      "git_blob_sha1": "5bac6b2c3f093e6760401af09fba4980fee1bcbc",
+      "catalog_id": "c5-real-por-que-los-agentes-autonomos-se-descontrolan",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/por-que-los-agentes-necesitan-memoria-con-evidencia.md",
+      "kind": "source_text",
+      "bytes": 7401,
+      "git_blob_sha1": "995f0692f88c83c3d6c8ae9918a7a6ead56af6c6",
+      "catalog_id": "c5-real-por-que-los-agentes-necesitan-memoria-con-evidencia",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/que-es-un-agente-autonomo-de-verdad.md",
+      "kind": "source_text",
+      "bytes": 10843,
+      "git_blob_sha1": "0f64a3d9fb3ab011f260152e535c024dbe37c4c1",
+      "catalog_id": "c5-real-que-es-un-agente-autonomo-de-verdad",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/realidad_y_substancia_djvu.txt",
+      "kind": "source_text",
+      "bytes": 907608,
+      "git_blob_sha1": "211fb636c1f728e812fd837aa418a90566145370",
+      "catalog_id": "escohotado-realidad-y-substancia",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/sovereign_agent_manifesto.md",
+      "kind": "source_text",
+      "bytes": 43460,
+      "git_blob_sha1": "808c0159a8e7feb92fb4cd1413f7726d07980ec3",
+      "catalog_id": "c5-real-sovereign-agent-manifesto",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/teorias_fundamentales.md",
+      "kind": "source_text",
+      "bytes": 8312,
+      "git_blob_sha1": "d5ca9b6f3200f9e7b110760cfbc7896cd621d791",
+      "catalog_id": "c5-real-teorias-fundamentales",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/termodinamica_enjambres.md",
+      "kind": "source_text",
+      "bytes": 5329,
+      "git_blob_sha1": "4a10442eb104008059f7fa61ee1db9581ca1a772",
+      "catalog_id": "c5-real-termodinamica-enjambres",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/ultrathink-vs-deep-think-2026.md",
+      "kind": "source_text",
+      "bytes": 11968,
+      "git_blob_sha1": "b2ff1bb6ed850d1cc9e7964ba66a7bd87988cc3f",
+      "catalog_id": "c5-real-ultrathink-vs-deep-think-2026",
+      "permission_evidence": null
+    },
+    {
+      "path": "texts/why-ai-agents-need-deterministic-guardrails.md",
+      "kind": "source_text",
+      "bytes": 10102,
+      "git_blob_sha1": "ae36a23fde275907d5bff61731580d2277257916",
+      "catalog_id": "c5-real-why-ai-agents-need-deterministic-guardrails",
+      "permission_evidence": null
+    }
+  ]
+}
