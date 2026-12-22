@@ -22,6 +22,10 @@ jobs:
           python-version: '3.11'
       - name: Check committed asset inventory
         run: python3 verify_assets.py
+      - name: Catalog identity and coverage
+        run: python3 escota_search.py --check-catalog
+      - name: Legacy extraction integrity
+        run: python3 audit_21_swarm_dataset.py
       - name: Run asset checks and require executed tests
         shell: bash
         run: |
