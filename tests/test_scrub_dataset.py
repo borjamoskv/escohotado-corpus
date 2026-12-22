@@ -1,7 +1,9 @@
+import io
 import json
 import re
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
 
 import scrub_dataset
@@ -45,6 +47,10 @@ class RewriteTest(unittest.TestCase):
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
         self.path = Path(folder.name) / "d.jsonl"
+        # CI requires "OK" to be the last line of the run.
+        output = redirect_stdout(io.StringIO())
+        output.__enter__()
+        self.addCleanup(output.__exit__, None, None, None)
         self.keep = ('{"a":  "ñ"}\n' + row("b") + "\n").encode()
         self.path.write_bytes(row("someone" + "@gmail.com").encode() + b"\n" + self.keep)
 
