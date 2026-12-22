@@ -11,18 +11,37 @@ permissions:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
           python-version: '3.11'
-      - name: Regression tests
-        run: python -m unittest discover -s tests -v
+      - name: Check committed asset inventory
+        run: python3 verify_assets.py
       - name: Catalog identity and coverage
-        run: python escota_search.py --check-catalog
+        run: python3 escota_search.py --check-catalog
       - name: Legacy extraction integrity
-        run: python audit_21_swarm_dataset.py
+        run: python3 audit_21_swarm_dataset.py
+      - name: Run asset checks and require executed tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          log="$(mktemp)"
+          trap 'rm -f "$log"' EXIT
+          python3 -m unittest discover -s tests -p 'test_*.py' 2>&1 | tee "$log"
+          python3 - "$log" <<'PY'
+          import re
+          import sys
+          from pathlib import Path
+
+          report = Path(sys.argv[1]).read_text(encoding="utf-8")
+          counts = re.findall(r"^Ran (\d+) tests? in ", report, re.MULTILINE)
+          if len(counts) != 1 or int(counts[0]) == 0:
+              sys.exit("Expected a non-empty unittest run")
+          if not re.search(r"^OK\s*\Z", report, re.MULTILINE):
+              sys.exit("Expected a successful run with no skipped or expected failures")
+          PY

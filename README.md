@@ -7,6 +7,7 @@ Corpus documental mixto, catálogo de procedencia y herramientas de auditoría l
 ## Consulta y verificación (Python 3.11+, sin dependencias)
 
 ```bash
+python3 verify_assets.py
 python3 escota_search.py --check-catalog
 python3 escota_search.py "substancia" --kind primary_ocr --limit 5
 python3 escota_search.py "termodinámica" --kind interpretation --json
@@ -30,7 +31,7 @@ El [manifiesto](manifest.json) usa rutas relativas y Git blob SHA-1 para identif
 ## Evidencia y límites
 
 - [swarm_audit_report.json](swarm_audit_report.json): informe histórico de 836 registros, 25 fuentes y una raíz Merkle declarada.
-- [dataset_health_report.json](dataset_health_report.json): informe histórico de 29.628 muestras multidominio, no 29.628 textos de Escohotado.
+- [dataset_health_report.json](dataset_health_report.json): informe histórico de 29.628 muestras multidominio, no 29.628 textos de Escohotado. Es anterior a la [retirada de filas con datos personales](INDEX.md#datos-personales).
 - El auditor reconstruye los fragmentos de 2.500 caracteres con paso 2.200 del generador legado, verifica el hash declarado y compara la respuesta almacenada con el fragmento original recortado. No sobrescribe informes; falla con código distinto de cero si detecta errores.
 - La minería anterior usa fragmentos textuales como respuestas del asistente. Integridad de extracción no implica calidad instruccional, capacidad de razonamiento ni ausencia de contaminación train/valid.
 - Los informes, splits y adaptadores existentes son artefactos históricos. Las cifras pueden corresponder a versiones distintas; no se certifican mediante este README.
@@ -52,4 +53,4 @@ Los motores externos mencionados en versiones anteriores no forman parte de este
 
 Que un texto sea accesible públicamente no prueba permiso de redistribución o entrenamiento. Antes de ampliar, publicar o reutilizar el corpus, documentar titular, fuente, edición y alcance de la autorización. El estado actual de derechos no está verificado.
 
-[Índice](INDEX.md) · [Seguridad](SECURITY.md)
+[Índice](INDEX.md) · [Inventario de assets](ASSET_PROVENANCE.json) · [Seguridad](SECURITY.md)

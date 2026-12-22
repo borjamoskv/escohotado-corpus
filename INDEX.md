@@ -24,6 +24,18 @@ python3 escota_search.py "termodinámica" --kind interpretation
 
 Las referencias de línea son posiciones del OCR local, no paginación editorial. El SHA-256 identifica el archivo consultado. La atribución y edición requieren comprobación documental independiente.
 
+## Inventario de assets
+
+[ASSET_PROVENANCE.json](ASSET_PROVENANCE.json) registra la ruta, la categoría, el tamaño y el identificador de blob Git de los 32 assets del [snapshot de referencia](https://github.com/borjamoskv/escohotado-corpus/tree/25f46848e2e90369a01069573938521e60991a2b): 25 textos, 5 datasets y 2 ficheros del adaptador MLX. `verify_assets.py` comprueba que los assets versionados coinciden. Un `permission_evidence` nulo significa que no consta ninguna autorización.
+
+Revise cada asset nuevo o modificado antes de actualizar el inventario.
+
+## Datos personales
+
+`moskv1_28792_master_sharegpt.jsonl` conserva su nombre, pero ya no todas sus filas originales. Se eliminaron enteras las que contenían datos personales, credenciales o rutas locales. `dataset_health_report.json` describe el dataset anterior a esa limpieza.
+
+[scrub_dataset.py](scrub_dataset.py) busca rutas locales, identificadores de WhatsApp, correos personales, NIF o NIE y contraseñas de aplicación de Gmail en los datasets versionados. La CI lo ejecuta con los tests. No es una anonimización completa: pueden quedar nombres, publicaciones y otros textos identificables. Ejecútelo de nuevo tras regenerar un dataset con `prepare_master_dataset.py`.
+
 ## Marco Ω118
 
 Monismo de substancia, emergencia no lineal e intercambio libre constituyen una lectura propia de C5-REAL inspirada en Escohotado. No se presentan como axiomas del autor ni como verificación formal.
