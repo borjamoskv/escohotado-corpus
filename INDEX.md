@@ -1,6 +1,6 @@
 # Collection index
 
-The [reference snapshot](https://github.com/borjamoskv/escohotado-corpus/tree/a070cfc75cfb69f49286dccb75ec09fdf250f458) has 32 tracked assets in the scope below.
+The [reference snapshot](https://github.com/borjamoskv/escohotado-corpus/tree/25f46848e2e90369a01069573938521e60991a2b) has 32 tracked assets in the scope below.
 
 | Group | Paths | Files | Review before reuse |
 | --- | --- | ---: | --- |
@@ -15,6 +15,12 @@ The [reference snapshot](https://github.com/borjamoskv/escohotado-corpus/tree/a0
 The optional `catalog_id` refers to an entry in the existing [work catalogue](manifest.json). The catalogue contains historical machine-specific paths. Use the relative paths in the inventory when locating assets.
 
 A null `permission_evidence` means this inventory supplies no supporting record. The original source or specific usage rights may require additional review. Preserve the reference snapshot and document the basis for any updated permissions.
+
+## Personal data
+
+`moskv1_28792_master_sharegpt.jsonl` keeps its original name but no longer has all of its original rows. Rows with personal data, credentials or machine-specific home paths were removed whole. `dataset_health_report.json` describes the dataset before that removal.
+
+[scrub_dataset.py](scrub_dataset.py) checks the committed datasets for home paths, WhatsApp identifiers, personal email addresses, Spanish identity numbers and Gmail app passwords. CI runs it through the tests. It is not a full anonymization: names, public posts and other identifying text can remain. Run it again after rebuilding a dataset with `prepare_master_dataset.py`.
 
 ## Updates
 
